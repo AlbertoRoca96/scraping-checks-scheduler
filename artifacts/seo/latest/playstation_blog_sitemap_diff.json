@@ -2,7 +2,7 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-11-30T06:00:44.947Z",
+  "checkedAt": "2026-11-30T20:47:01.871Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
@@ -12,7 +12,6 @@
       "https://blog.playstation.com/2025/06/04/state-of-play-ghost-of-yotei-gameplay-deep-dive-coming-july-2025/",
       "https://blog.playstation.com/2025/06/04/state-of-play-june-2025-all-announcements-trailers/",
       "https://blog.playstation.com/2025/06/04/sword-of-the-sea-launches-august-19-on-ps5-as-part-of-playstation-plus-game-catalog/",
-      "https://blog.playstation.com/2025/06/04/unveiling-007-first-light-io-interactives-james-bond-action-adventure-game/",
       "https://blog.playstation.com/2025/06/05/helldivers-2-force-of-law-warbond-launches-june-12/",
       "https://blog.playstation.com/2025/06/05/sword-of-the-sea-hands-on-report/",
       "https://blog.playstation.com/2025/06/06/capcom-announces-resident-evil-requiem-year-3-for-street-fighter-6-and-updates-to-onimusha-way-of-the-sword/",
@@ -807,7 +806,8 @@
       "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/",
       "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
       "https://blog.playstation.com/2026/11/26/infinity-nikki-version-3-0-of-yesterday-and-tomorrow-update-live-today-on-ps5/",
-      "https://blog.playstation.com/2026/11/27/share-of-the-week-gathered/"
+      "https://blog.playstation.com/2026/11/27/share-of-the-week-gathered/",
+      "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/"
     ],
     "removed": []
   }
