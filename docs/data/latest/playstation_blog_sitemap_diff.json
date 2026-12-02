@@ -2,14 +2,13 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-01T10:22:06.482Z",
+  "checkedAt": "2026-12-02T10:01:49.593Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
       "https://blog.playstation.com/2025/06/04/marvel-tokon-fighting-souls-launches-2026-on-ps5-steam-and-epic/",
-      "https://blog.playstation.com/2025/06/04/state-of-play-ghost-of-yotei-gameplay-deep-dive-coming-july-2025/",
       "https://blog.playstation.com/2025/06/04/state-of-play-june-2025-all-announcements-trailers/",
       "https://blog.playstation.com/2025/06/04/sword-of-the-sea-launches-august-19-on-ps5-as-part-of-playstation-plus-game-catalog/",
       "https://blog.playstation.com/2025/06/05/helldivers-2-force-of-law-warbond-launches-june-12/",
@@ -776,10 +775,6 @@
       "https://blog.playstation.com/2026/10/28/suit-up-as-astro-bot-in-rayman-legends-retold/",
       "https://blog.playstation.com/2026/10/30/official-playstation-podcast-episode-552-shivering-silver/",
       "https://blog.playstation.com/2026/10/30/share-of-the-week-costumes-3/",
-      "https://blog.playstation.com/2026/11/02/20-years-of-playstation-store-devs-share-the-great-games-that-surprised-them-most/",
-      "https://blog.playstation.com/2026/11/02/90s-style-sci-fi-horror-derelikt-launches-nov-13-on-ps5/",
-      "https://blog.playstation.com/2026/11/02/godzilla-destroy-all-monsters-melee-remastered-fighter-guide/",
-      "https://blog.playstation.com/2026/11/02/players-choice-vote-for-octobers-best-new-game-4/",
       "https://blog.playstation.com/2026/11/03/grand-theft-auto-vi-pre-download-begins-november-10/",
       "https://blog.playstation.com/2026/11/03/helldivers-2-new-poisonous-terminid-types-more-bug-caves-spawn-across-the-galaxy-today/",
       "https://blog.playstation.com/2026/11/03/playstations-black-friday-deals-2026/",
@@ -807,7 +802,12 @@
       "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
       "https://blog.playstation.com/2026/11/26/infinity-nikki-version-3-0-of-yesterday-and-tomorrow-update-live-today-on-ps5/",
       "https://blog.playstation.com/2026/11/27/share-of-the-week-gathered/",
-      "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/"
+      "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/",
+      "https://blog.playstation.com/2026/12/01/action-rpg-second-stone-announced-for-ps5/",
+      "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/",
+      "https://blog.playstation.com/2026/12/01/players-choice-vote-for-novembers-best-new-game-2/",
+      "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/",
+      "https://blog.playstation.com/2026/12/01/runescape-dragonwilds-timeless-treasures-collectors-pack-1-1-update-launch-dec-8/"
     ],
     "removed": []
   }
