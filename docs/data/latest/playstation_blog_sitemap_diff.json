@@ -2,17 +2,12 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-02T10:01:49.593Z",
+  "checkedAt": "2026-12-03T14:33:33.693Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
-      "https://blog.playstation.com/2025/06/04/marvel-tokon-fighting-souls-launches-2026-on-ps5-steam-and-epic/",
-      "https://blog.playstation.com/2025/06/04/state-of-play-june-2025-all-announcements-trailers/",
-      "https://blog.playstation.com/2025/06/04/sword-of-the-sea-launches-august-19-on-ps5-as-part-of-playstation-plus-game-catalog/",
-      "https://blog.playstation.com/2025/06/05/helldivers-2-force-of-law-warbond-launches-june-12/",
-      "https://blog.playstation.com/2025/06/05/sword-of-the-sea-hands-on-report/",
       "https://blog.playstation.com/2025/06/06/capcom-announces-resident-evil-requiem-year-3-for-street-fighter-6-and-updates-to-onimusha-way-of-the-sword/",
       "https://blog.playstation.com/2025/06/06/genshin-impact-version-5-7-arrives-with-skirk-on-june-18/",
       "https://blog.playstation.com/2025/06/06/get-a-new-look-at-the-seven-deadly-sins-origin-coming-to-ps5-this-year/",
@@ -775,10 +770,10 @@
       "https://blog.playstation.com/2026/10/28/suit-up-as-astro-bot-in-rayman-legends-retold/",
       "https://blog.playstation.com/2026/10/30/official-playstation-podcast-episode-552-shivering-silver/",
       "https://blog.playstation.com/2026/10/30/share-of-the-week-costumes-3/",
-      "https://blog.playstation.com/2026/11/03/grand-theft-auto-vi-pre-download-begins-november-10/",
-      "https://blog.playstation.com/2026/11/03/helldivers-2-new-poisonous-terminid-types-more-bug-caves-spawn-across-the-galaxy-today/",
-      "https://blog.playstation.com/2026/11/03/playstations-black-friday-deals-2026/",
-      "https://blog.playstation.com/2026/11/03/sonic-racing-crossworlds-year-two-begins-today-with-duel-mode-new-characters-gadgets-and-more/",
+      "https://blog.playstation.com/2026/11/02/20-years-of-playstation-store-devs-share-the-great-games-that-surprised-them-most/",
+      "https://blog.playstation.com/2026/11/02/90s-style-sci-fi-horror-derelikt-launches-nov-13-on-ps5/",
+      "https://blog.playstation.com/2026/11/02/godzilla-destroy-all-monsters-melee-remastered-fighter-guide/",
+      "https://blog.playstation.com/2026/11/02/players-choice-vote-for-octobers-best-new-game-4/",
       "https://blog.playstation.com/2026/11/04/bringing-jin-sakai-back-to-life-for-ghost-of-yotei-most-wanted/",
       "https://blog.playstation.com/2026/11/04/playstation-store-october-2026s-top-downloads/",
       "https://blog.playstation.com/2026/11/05/assassins-creed-valhalla-new-update-brings-new-game-upgraded-pssr-support-for-ps5-pro-today/",
@@ -807,7 +802,12 @@
       "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/",
       "https://blog.playstation.com/2026/12/01/players-choice-vote-for-novembers-best-new-game-2/",
       "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/",
-      "https://blog.playstation.com/2026/12/01/runescape-dragonwilds-timeless-treasures-collectors-pack-1-1-update-launch-dec-8/"
+      "https://blog.playstation.com/2026/12/01/runescape-dragonwilds-timeless-treasures-collectors-pack-1-1-update-launch-dec-8/",
+      "https://blog.playstation.com/2026/12/02/how-one-ghost-sketch-became-waltz-and-jam-coming-to-ps5-on-december-3/",
+      "https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/",
+      "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/",
+      "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories/",
+      "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced/"
     ],
     "removed": []
   }
