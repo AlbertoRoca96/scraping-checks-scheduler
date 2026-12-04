@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:33:34.750Z",
+  "generatedAt": "2026-12-04T08:51:19.771Z",
   "group": "seo",
   "summary": [
     {
@@ -16,8 +16,7 @@
       "type": "sitemap_diff",
       "changed": true,
       "changedKeys": [
-        "added",
-        "nowCount"
+        "added"
       ],
       "error": null
     }
