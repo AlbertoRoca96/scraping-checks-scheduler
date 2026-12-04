@@ -1,6 +1,6 @@
-# Scrape Report (2026-12-04T08:51:56.718Z)
+# Scrape Report (2026-12-04T18:41:42.066Z)
 
-Group: `default`  |  Run: https://github.com/AlbertoRoca96/scraping-checks-scheduler/actions/runs/47301082777
+Group: `default`  |  Run: https://github.com/AlbertoRoca96/scraping-checks-scheduler/actions/runs/47400170226
 
 | Check | Changed | Keys | Error |
 |---|:---:|:--|:--|

@@ -2,17 +2,13 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-04T08:51:16.944Z",
+  "checkedAt": "2026-12-04T18:40:45.858Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
       "https://blog.playstation.com/2025/06/06/capcom-announces-resident-evil-requiem-year-3-for-street-fighter-6-and-updates-to-onimusha-way-of-the-sword/",
-      "https://blog.playstation.com/2025/06/06/get-a-new-look-at-the-seven-deadly-sins-origin-coming-to-ps5-this-year/",
-      "https://blog.playstation.com/2025/06/06/lies-of-p-overture-out-today-full-gameplay-details-revealed/",
-      "https://blog.playstation.com/2025/06/06/official-playstation-podcast-episode-516-all-aboard-the-nightreign/",
-      "https://blog.playstation.com/2025/06/06/sonic-racing-crossworlds-comes-to-playstation-on-september-25/",
       "https://blog.playstation.com/2025/06/09/summer-game-fest-2025-hands-on-report/",
       "https://blog.playstation.com/2025/06/11/gran-turismo-world-series-2025-round-1-recap-great-racing-in-london/",
       "https://blog.playstation.com/2025/06/11/playstation-plus-game-catalog-for-june-fbc-firebreak-battlefield-2042-five-nights-at-freddys-help-wanted-2-and-more/",
@@ -807,7 +803,11 @@
       "https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/",
       "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/",
       "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories/",
-      "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced/"
+      "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced/",
+      "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
+      "https://blog.playstation.com/2026/12/04/official-playstation-podcast-episode-554-hard-mode/",
+      "https://blog.playstation.com/2026/12/04/saros-how-rahul-kohli-and-housemarque-brought-arjun-devraj-to-life/",
+      "https://blog.playstation.com/2026/12/04/share-of-the-week-jump/"
     ],
     "removed": []
   }
