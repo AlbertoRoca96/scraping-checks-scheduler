@@ -2,18 +2,17 @@
   "name": "nintendo_us_news_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://noa-prod-graph-sitemaps.s3.amazonaws.com/nintendo.com/us/news/sitemap.xml",
-  "checkedAt": "2026-12-05T12:54:33.343Z",
+  "checkedAt": "2026-12-05T21:42:00.591Z",
   "data": {
     "source": "https://noa-prod-graph-sitemaps.s3.amazonaws.com/nintendo.com/us/news/sitemap.xml",
-    "nowCount": 6,
+    "nowCount": 5,
     "prevCount": 0,
     "added": [
       "https://www.nintendo.com/us/whatsnew/become-a-monster-wrangler-in-dragon-quest-monsters-the-withered-world/",
       "https://www.nintendo.com/us/whatsnew/level-up-your-gaming-with-these-upgrade-packs-for-nintendo-switch-2/",
       "https://www.nintendo.com/us/whatsnew/mobile-news-discover-new-ways-to-play-with-your-photos-in-pictonico/",
       "https://www.nintendo.com/us/whatsnew/sound-the-hunting-horns-monster-hunter-wilds-is-approaching/",
-      "https://www.nintendo.com/us/whatsnew/watch-the-seasons-best-compete-in-the-mario-kart-world-fall-cup-2026-tournament/",
-      "https://www.nintendo.com/us/whatsnew/xenoblade-chronicles-3-nintendo-switch-2-edition-is-out-now-live-to-fight-fight-to-live/"
+      "https://www.nintendo.com/us/whatsnew/watch-the-seasons-best-compete-in-the-mario-kart-world-fall-cup-2026-tournament/"
     ],
     "removed": []
   }
