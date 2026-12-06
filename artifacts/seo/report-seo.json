@@ -1,14 +1,12 @@
 {
-  "generatedAt": "2026-12-06T02:57:34.213Z",
+  "generatedAt": "2026-12-06T12:51:50.860Z",
   "group": "seo",
   "summary": [
     {
       "name": "playstation_blog_sitemap_diff",
       "type": "sitemap_diff",
-      "changed": true,
-      "changedKeys": [
-        "added"
-      ],
+      "changed": false,
+      "changedKeys": [],
       "error": null
     },
     {
