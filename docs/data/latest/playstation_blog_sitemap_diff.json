@@ -2,16 +2,13 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-08T04:46:47.283Z",
+  "checkedAt": "2026-12-08T17:37:38.256Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
-      "https://blog.playstation.com/2025/06/13/share-of-the-week-stealth/",
-      "https://blog.playstation.com/2025/06/17/playstation-stores-mid-year-deals-promotion-live-june-18/",
       "https://blog.playstation.com/2025/06/18/climate-station-launches-today-on-ps5-and-ps-vr2/",
-      "https://blog.playstation.com/2025/06/18/cultural-lessons-for-ghost-of-yotei/",
       "https://blog.playstation.com/2025/06/20/honkai-star-rail-version-3-4-arrives-july-2/",
       "https://blog.playstation.com/2025/06/20/official-playstation-podcast-episode-517-shocking-developments/",
       "https://blog.playstation.com/2025/06/20/share-of-the-week-swim/",
@@ -807,7 +804,10 @@
       "https://blog.playstation.com/2026/12/04/share-of-the-week-jump/",
       "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
       "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/",
-      "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/"
+      "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/",
+      "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/",
+      "https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now/",
+      "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
     ],
     "removed": []
   }
