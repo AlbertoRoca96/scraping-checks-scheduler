@@ -2,15 +2,12 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-07T14:39:12.425Z",
+  "checkedAt": "2026-12-08T04:46:47.283Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
-      "https://blog.playstation.com/2025/06/11/gran-turismo-world-series-2025-round-1-recap-great-racing-in-london/",
-      "https://blog.playstation.com/2025/06/11/playstation-plus-game-catalog-for-june-fbc-firebreak-battlefield-2042-five-nights-at-freddys-help-wanted-2-and-more/",
-      "https://blog.playstation.com/2025/06/12/fbc-firebreak-developers-discuss-the-inspiration-and-challenges-creating-their-first-multiplayer-title/",
       "https://blog.playstation.com/2025/06/13/share-of-the-week-stealth/",
       "https://blog.playstation.com/2025/06/17/playstation-stores-mid-year-deals-promotion-live-june-18/",
       "https://blog.playstation.com/2025/06/18/climate-station-launches-today-on-ps5-and-ps-vr2/",
@@ -807,7 +804,10 @@
       "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
       "https://blog.playstation.com/2026/12/04/official-playstation-podcast-episode-554-hard-mode/",
       "https://blog.playstation.com/2026/12/04/saros-how-rahul-kohli-and-housemarque-brought-arjun-devraj-to-life/",
-      "https://blog.playstation.com/2026/12/04/share-of-the-week-jump/"
+      "https://blog.playstation.com/2026/12/04/share-of-the-week-jump/",
+      "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
+      "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/",
+      "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/"
     ],
     "removed": []
   }
