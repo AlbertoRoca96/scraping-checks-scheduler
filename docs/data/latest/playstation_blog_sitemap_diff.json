@@ -2,16 +2,14 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-09T03:10:45.314Z",
+  "checkedAt": "2026-12-09T17:36:20.833Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
-      "https://blog.playstation.com/2025/06/20/honkai-star-rail-version-3-4-arrives-july-2/",
       "https://blog.playstation.com/2025/06/20/official-playstation-podcast-episode-517-shocking-developments/",
       "https://blog.playstation.com/2025/06/20/share-of-the-week-swim/",
-      "https://blog.playstation.com/2025/06/20/sharpen-your-blade-undead-citadel-arrives-june-26-on-ps-vr2/",
       "https://blog.playstation.com/2025/06/23/an-exclusive-look-at-towa-and-the-guardians-of-the-sacred-trees-perilous-encounters/",
       "https://blog.playstation.com/2025/06/23/diving-into-cronos-the-new-dawns-combat-system-and-unique-merge-mechanic/",
       "https://blog.playstation.com/2025/06/23/vrider-sbk-races-onto-ps-vr2-june-27/",
@@ -807,7 +805,9 @@
       "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/",
       "https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now/",
       "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/",
-      "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+      "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
+      "https://blog.playstation.com/2026/12/09/gran-turismo-7-spec-iv-part-2-launches-today-the-playerbase-winner-announced/",
+      "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
     ],
     "removed": []
   }

@@ -2,12 +2,13 @@
   "name": "nintendo_us_news_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://noa-prod-graph-sitemaps.s3.amazonaws.com/nintendo.com/us/news/sitemap.xml",
-  "checkedAt": "2026-12-09T03:10:46.511Z",
+  "checkedAt": "2026-12-09T17:36:22.029Z",
   "data": {
     "source": "https://noa-prod-graph-sitemaps.s3.amazonaws.com/nintendo.com/us/news/sitemap.xml",
-    "nowCount": 3,
+    "nowCount": 4,
     "prevCount": 0,
     "added": [
+      "https://www.nintendo.com/us/whatsnew/catch-up-on-mario-and-his-pals-with-this-stache-of-games-2026/",
       "https://www.nintendo.com/us/whatsnew/keep-your-familys-experiences-fun-and-safe-with-the-nintendo-switch-parental-controls-app/",
       "https://www.nintendo.com/us/whatsnew/listen-back-on-2026-with-nintendo-music/",
       "https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/"
