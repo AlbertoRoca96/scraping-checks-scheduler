@@ -2,14 +2,17 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-09T17:36:20.833Z",
+  "checkedAt": "2026-12-10T07:19:25.854Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
+      "https://blog.playstation.com/2025/06/18/climate-station-launches-today-on-ps5-and-ps-vr2/",
+      "https://blog.playstation.com/2025/06/20/honkai-star-rail-version-3-4-arrives-july-2/",
       "https://blog.playstation.com/2025/06/20/official-playstation-podcast-episode-517-shocking-developments/",
       "https://blog.playstation.com/2025/06/20/share-of-the-week-swim/",
+      "https://blog.playstation.com/2025/06/20/sharpen-your-blade-undead-citadel-arrives-june-26-on-ps-vr2/",
       "https://blog.playstation.com/2025/06/23/an-exclusive-look-at-towa-and-the-guardians-of-the-sacred-trees-perilous-encounters/",
       "https://blog.playstation.com/2025/06/23/diving-into-cronos-the-new-dawns-combat-system-and-unique-merge-mechanic/",
       "https://blog.playstation.com/2025/06/23/vrider-sbk-races-onto-ps-vr2-june-27/",
@@ -766,10 +769,6 @@
       "https://blog.playstation.com/2026/11/05/assassins-creed-valhalla-new-update-brings-new-game-upgraded-pssr-support-for-ps5-pro-today/",
       "https://blog.playstation.com/2026/11/06/hozy-brings-calm-tactile-home-restoration-to-ps5-on-november-9/",
       "https://blog.playstation.com/2026/11/06/share-of-the-week-shadows-2/",
-      "https://blog.playstation.com/2026/11/10/marathon-symbiosis-update-launches-december-8-adding-new-pve-and-pvp-modes-weapons-and-more/",
-      "https://blog.playstation.com/2026/11/10/playstation-plus-game-catalog-for-november-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-and-more/",
-      "https://blog.playstation.com/2026/11/10/pre-load-grand-theft-auto-vi-on-ps5-starting-today/",
-      "https://blog.playstation.com/2026/11/10/the-outer-worlds-2s-first-dlc-arrives-december-2/",
       "https://blog.playstation.com/2026/11/12/once-human-season-5-gameplay-showcases-co-op-colossus-boss-battle-live-november-18/",
       "https://blog.playstation.com/2026/11/12/vindictus-defying-fate-comes-to-ps5-next-year/",
       "https://blog.playstation.com/2026/11/13/guild-saga-vanished-worlds-brings-tactical-adventure-to-ps5-in-may-2027/",
@@ -807,7 +806,8 @@
       "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/",
       "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
       "https://blog.playstation.com/2026/12/09/gran-turismo-7-spec-iv-part-2-launches-today-the-playerbase-winner-announced/",
-      "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+      "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/"
     ],
     "removed": []
   }
