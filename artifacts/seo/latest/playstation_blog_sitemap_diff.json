@@ -2,15 +2,12 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-11T01:02:54.530Z",
+  "checkedAt": "2026-12-11T17:35:38.452Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
-      "https://blog.playstation.com/2025/06/23/an-exclusive-look-at-towa-and-the-guardians-of-the-sacred-trees-perilous-encounters/",
-      "https://blog.playstation.com/2025/06/23/diving-into-cronos-the-new-dawns-combat-system-and-unique-merge-mechanic/",
-      "https://blog.playstation.com/2025/06/23/vrider-sbk-races-onto-ps-vr2-june-27/",
       "https://blog.playstation.com/2025/06/24/dreams-of-another-ps-vr2-gameplay-revealed/",
       "https://blog.playstation.com/2025/06/24/grit-and-valor-1949-launches-on-playstation-vr2-ps5-august-21/",
       "https://blog.playstation.com/2025/06/24/hotel-infinity-is-coming-to-ps-vr2-in-2025/",
@@ -807,7 +804,10 @@
       "https://blog.playstation.com/2026/12/09/gran-turismo-7-spec-iv-part-2-launches-today-the-playerbase-winner-announced/",
       "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
       "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/",
-      "https://blog.playstation.com/2026/12/10/behind-the-gran-turismo-7-spec-iv-update-an-interview-with-series-producer-kazunori-yamauchi/"
+      "https://blog.playstation.com/2026/12/10/behind-the-gran-turismo-7-spec-iv-update-an-interview-with-series-producer-kazunori-yamauchi/",
+      "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
+      "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
+      "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/"
     ],
     "removed": []
   }

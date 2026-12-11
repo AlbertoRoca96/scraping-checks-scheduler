@@ -1,0 +1,20 @@
+{
+  "name": "nintendo_us_news_sitemap_diff",
+  "type": "sitemap_diff",
+  "url": "https://noa-prod-graph-sitemaps.s3.amazonaws.com/nintendo.com/us/news/sitemap.xml",
+  "checkedAt": "2026-12-11T17:35:39.574Z",
+  "data": {
+    "source": "https://noa-prod-graph-sitemaps.s3.amazonaws.com/nintendo.com/us/news/sitemap.xml",
+    "nowCount": 6,
+    "prevCount": 0,
+    "added": [
+      "https://www.nintendo.com/us/whatsnew/become-a-gamechat-pro-with-this-guide/",
+      "https://www.nintendo.com/us/whatsnew/competitive-play-splatoon-3-north-american-league-2026/",
+      "https://www.nintendo.com/us/whatsnew/fromsoftwares-the-duskbloods-launch-date-announced-at-the-game-awards-2026-coming-exclusively-for-nintendo-switch-2-on-march-18-2027/",
+      "https://www.nintendo.com/us/whatsnew/mobile-news-adventure-is-afoot-secret-caves-arrive-in-pikmin-bloom/",
+      "https://www.nintendo.com/us/whatsnew/part-2-of-the-pokemon-pokopia-expansion-pass-paid-dlc-is-out-now-its-time-to-get-fancy/",
+      "https://www.nintendo.com/us/whatsnew/spyro-a-realm-beyond-soars-april-2-on-nintendo-switch-2/"
+    ],
+    "removed": []
+  }
+}
