@@ -1,0 +1,10 @@
+{
+  "name": "sec_aapl_8k_list_hash",
+  "type": "content_watch",
+  "url": "https://www.sec.gov/edgar/browse/?CIK=0000320193&owner=exclude",
+  "checkedAt": "2026-12-13T15:29:28.213Z",
+  "data": {
+    "hash": "8fa58b3d61c9ef27e7da6172006d35f62caa2f6a7ac24c73c6c66f8310690097",
+    "length": 335
+  }
+}
