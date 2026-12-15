@@ -2,15 +2,12 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-14T06:01:39.194Z",
+  "checkedAt": "2026-12-15T04:26:44.697Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
-      "https://blog.playstation.com/2025/06/24/dreams-of-another-ps-vr2-gameplay-revealed/",
-      "https://blog.playstation.com/2025/06/24/grit-and-valor-1949-launches-on-playstation-vr2-ps5-august-21/",
-      "https://blog.playstation.com/2025/06/24/hotel-infinity-is-coming-to-ps-vr2-in-2025/",
       "https://blog.playstation.com/2025/06/24/little-nightmares-iii-launches-oct-10-on-ps5-ps4-carnevale-level-revealed/",
       "https://blog.playstation.com/2025/06/24/reveals-and-updates-on-upcoming-ps-vr2-titles/",
       "https://blog.playstation.com/2025/06/25/death-stranding-2-on-the-beach-launch-interview/",
@@ -807,7 +804,10 @@
       "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
       "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
       "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/",
-      "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/"
+      "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
+      "https://blog.playstation.com/2026/12/14/7-independent-games-from-2026-that-delighted-the-playstation-indies-team/",
+      "https://blog.playstation.com/2026/12/14/behind-the-scenes-of-outbounds-meet-the-locals-update-out-today-on-ps5/",
+      "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17/"
     ],
     "removed": []
   }
