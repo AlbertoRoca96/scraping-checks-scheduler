@@ -1,0 +1,21 @@
+{
+  "name": "nintendo_us_news_sitemap_diff",
+  "type": "sitemap_diff",
+  "url": "https://noa-prod-graph-sitemaps.s3.amazonaws.com/nintendo.com/us/news/sitemap.xml",
+  "checkedAt": "2026-12-16T01:52:52.402Z",
+  "data": {
+    "source": "https://noa-prod-graph-sitemaps.s3.amazonaws.com/nintendo.com/us/news/sitemap.xml",
+    "nowCount": 7,
+    "prevCount": 0,
+    "added": [
+      "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-24-the-legend-of-zelda-ocarina-of-time-part-2/",
+      "https://www.nintendo.com/us/whatsnew/join-the-delibird-gift-collection-event-in-pokemon-pokopia/",
+      "https://www.nintendo.com/us/whatsnew/mobile-news-ragnaroek-rages-on-in-book-xi-of-fire-emblem-heroes/",
+      "https://www.nintendo.com/us/whatsnew/new-updates-for-the-nintendo-classics-library-of-games-dec-2026/",
+      "https://www.nintendo.com/us/whatsnew/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now/",
+      "https://www.nintendo.com/us/whatsnew/tune-in-to-the-metroid-ravenous-direct-on-jan-7-at-6am-pt/",
+      "https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/"
+    ],
+    "removed": []
+  }
+}

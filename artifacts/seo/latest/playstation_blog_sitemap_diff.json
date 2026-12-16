@@ -2,18 +2,15 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-15T04:26:44.697Z",
+  "checkedAt": "2026-12-16T01:52:51.501Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
-      "https://blog.playstation.com/2025/06/24/little-nightmares-iii-launches-oct-10-on-ps5-ps4-carnevale-level-revealed/",
-      "https://blog.playstation.com/2025/06/24/reveals-and-updates-on-upcoming-ps-vr2-titles/",
       "https://blog.playstation.com/2025/06/25/death-stranding-2-on-the-beach-launch-interview/",
       "https://blog.playstation.com/2025/06/25/digimon-story-time-stranger-introducing-new-digimon-enhancement-systems/",
       "https://blog.playstation.com/2025/06/25/gran-turismo-7-update-1-60-available-today/",
-      "https://blog.playstation.com/2025/06/25/playstation-plus-monthly-games-for-july-a-big-thank-you-to-players-for-15-wonderful-years/",
       "https://blog.playstation.com/2025/06/26/acclaimed-co-op-science-survival-crafter-abiotic-factor-hits-ps5-july-22/",
       "https://blog.playstation.com/2025/06/26/monster-hunter-wilds-second-free-title-update-brings-fierce-new-monsters-and-more-june-30/",
       "https://blog.playstation.com/2025/06/26/resident-evil-requiem-producer-masato-kumazawa-qa/",
@@ -807,7 +804,10 @@
       "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
       "https://blog.playstation.com/2026/12/14/7-independent-games-from-2026-that-delighted-the-playstation-indies-team/",
       "https://blog.playstation.com/2026/12/14/behind-the-scenes-of-outbounds-meet-the-locals-update-out-today-on-ps5/",
-      "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17/"
+      "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17/",
+      "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/",
+      "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
+      "https://blog.playstation.com/2026/12/15/seasons-greetings-2026-from-playstation-blog-and-friends/"
     ],
     "removed": []
   }
