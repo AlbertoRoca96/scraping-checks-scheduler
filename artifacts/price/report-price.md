@@ -1,6 +1,6 @@
-# Scrape Report (2026-12-16T01:52:43.949Z)
+# Scrape Report (2026-12-16T13:08:58.906Z)
 
-Group: `price`  |  Run: https://github.com/AlbertoRoca96/scraping-checks-scheduler/actions/runs/49696492463
+Group: `price`  |  Run: https://github.com/AlbertoRoca96/scraping-checks-scheduler/actions/runs/49803976161
 
 | Check | Changed | Keys | Error |
 |---|:---:|:--|:--|
