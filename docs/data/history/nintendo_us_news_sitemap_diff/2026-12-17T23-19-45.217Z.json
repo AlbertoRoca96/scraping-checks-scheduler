@@ -1,0 +1,16 @@
+{
+  "name": "nintendo_us_news_sitemap_diff",
+  "type": "sitemap_diff",
+  "url": "https://noa-prod-graph-sitemaps.s3.amazonaws.com/nintendo.com/us/news/sitemap.xml",
+  "checkedAt": "2026-12-17T23:19:45.217Z",
+  "data": {
+    "source": "https://noa-prod-graph-sitemaps.s3.amazonaws.com/nintendo.com/us/news/sitemap.xml",
+    "nowCount": 2,
+    "prevCount": 0,
+    "added": [
+      "https://www.nintendo.com/us/whatsnew/tune-in-to-the-metroid-ravenous-direct-on-jan-7-at-6am-pt/",
+      "https://www.nintendo.com/us/whatsnew/victory-is-only-the-beginning-in-fortnite-infinite/"
+    ],
+    "removed": []
+  }
+}
