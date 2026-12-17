@@ -2,7 +2,7 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-17T12:19:14.320Z",
+  "checkedAt": "2026-12-17T18:49:29.893Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
@@ -10,7 +10,6 @@
     "added": [
       "https://blog.playstation.com/2025/06/25/death-stranding-2-on-the-beach-launch-interview/",
       "https://blog.playstation.com/2025/06/25/digimon-story-time-stranger-introducing-new-digimon-enhancement-systems/",
-      "https://blog.playstation.com/2025/06/25/gran-turismo-7-update-1-60-available-today/",
       "https://blog.playstation.com/2025/06/26/acclaimed-co-op-science-survival-crafter-abiotic-factor-hits-ps5-july-22/",
       "https://blog.playstation.com/2025/06/26/monster-hunter-wilds-second-free-title-update-brings-fierce-new-monsters-and-more-june-30/",
       "https://blog.playstation.com/2025/06/26/resident-evil-requiem-producer-masato-kumazawa-qa/",
@@ -807,6 +806,7 @@
       "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
       "https://blog.playstation.com/2026/12/15/seasons-greetings-2026-from-playstation-blog-and-friends/",
       "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
+      "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability/",
       "https://blog.playstation.com/2026/12/17/escape-the-backrooms-invites-you-to-the-afterparty-update-live-today/"
     ],
     "removed": []
