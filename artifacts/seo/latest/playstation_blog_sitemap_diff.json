@@ -2,14 +2,12 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-18T17:21:28.189Z",
+  "checkedAt": "2026-12-18T21:33:54.443Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
-      "https://blog.playstation.com/2025/06/26/monster-hunter-wilds-second-free-title-update-brings-fierce-new-monsters-and-more-june-30/",
-      "https://blog.playstation.com/2025/06/27/share-of-the-week-maximalism/",
       "https://blog.playstation.com/2025/07/01/players-choice-vote-for-june-2025s-best-new-game/",
       "https://blog.playstation.com/2025/07/01/revealing-full-metal-schoolgirl-an-over-the-top-action-game-from-d3publisher-out-oct-23/",
       "https://blog.playstation.com/2025/07/03/playstation-store-june-2025s-top-downloads/",
@@ -807,7 +805,9 @@
       "https://blog.playstation.com/2026/12/17/escape-the-backrooms-invites-you-to-the-afterparty-update-live-today/",
       "https://blog.playstation.com/2026/12/18/fate-extra-record-demo-launches-on-ps5-today/",
       "https://blog.playstation.com/2026/12/18/final-fantasy-x-25th-anniversary-interview/",
-      "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/"
+      "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
+      "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
+      "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/"
     ],
     "removed": []
   }

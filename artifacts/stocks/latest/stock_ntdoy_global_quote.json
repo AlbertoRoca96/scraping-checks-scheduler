@@ -2,7 +2,7 @@
   "name": "stock_ntdoy_global_quote",
   "type": "stock_quote",
   "url": "https://www.alphavantage.co/documentation/#latestprice",
-  "checkedAt": "2026-12-18T19:50:51.489Z",
+  "checkedAt": "2026-12-18T21:33:50.223Z",
   "data": {
     "symbol": "NTDOY",
     "source": "alphavantage",
