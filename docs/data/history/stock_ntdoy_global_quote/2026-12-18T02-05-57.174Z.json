@@ -1,0 +1,25 @@
+{
+  "name": "stock_ntdoy_global_quote",
+  "type": "stock_quote",
+  "url": "https://www.alphavantage.co/documentation/#latestprice",
+  "checkedAt": "2026-12-18T02:05:57.174Z",
+  "data": {
+    "symbol": "NTDOY",
+    "source": "alphavantage",
+    "price": 13.15,
+    "change": 0.43,
+    "changePercent": 3.3805,
+    "raw": {
+      "01. symbol": "NTDOY",
+      "02. open": "13.0800",
+      "03. high": "13.2400",
+      "04. low": "13.0800",
+      "05. price": "13.1500",
+      "06. volume": "1848839",
+      "07. latest trading day": "2026-12-17",
+      "08. previous close": "12.7200",
+      "09. change": "0.4300",
+      "10. change percent": "3.3805%"
+    }
+  }
+}

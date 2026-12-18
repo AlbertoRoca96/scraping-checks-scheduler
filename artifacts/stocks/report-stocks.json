@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:19:45.882Z",
+  "generatedAt": "2026-12-18T02:05:57.366Z",
   "group": "stocks",
   "summary": [
     {
@@ -9,9 +9,7 @@
       "changedKeys": [
         "change",
         "changePercent",
-        "price",
-        "source",
-        "symbol"
+        "price"
       ],
       "error": null
     }
