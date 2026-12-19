@@ -1,12 +1,16 @@
 {
-  "generatedAt": "2026-12-18T23:25:40.005Z",
+  "generatedAt": "2026-12-19T01:00:09.289Z",
   "group": "stocks",
   "summary": [
     {
       "name": "stock_ntdoy_global_quote",
       "type": "stock_quote",
-      "changed": false,
-      "changedKeys": [],
+      "changed": true,
+      "changedKeys": [
+        "change",
+        "changePercent",
+        "price"
+      ],
       "error": null
     }
   ]

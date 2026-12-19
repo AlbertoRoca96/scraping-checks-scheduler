@@ -2,14 +2,13 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-18T21:33:54.443Z",
+  "checkedAt": "2026-12-19T01:00:38.018Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
       "https://blog.playstation.com/2025/07/01/players-choice-vote-for-june-2025s-best-new-game/",
-      "https://blog.playstation.com/2025/07/01/revealing-full-metal-schoolgirl-an-over-the-top-action-game-from-d3publisher-out-oct-23/",
       "https://blog.playstation.com/2025/07/03/playstation-store-june-2025s-top-downloads/",
       "https://blog.playstation.com/2025/07/04/official-playstation-podcast-episode-518-expedition-connection/",
       "https://blog.playstation.com/2025/07/04/share-of-the-week-death-stranding-2-on-the-beach/",
@@ -758,6 +757,7 @@
       "https://blog.playstation.com/2026/11/13/share-of-the-week-lights/",
       "https://blog.playstation.com/2026/11/17/first-details-on-mlb-the-show-27/",
       "https://blog.playstation.com/2026/11/17/introducing-hounded-crafting-the-dog-adventure-coming-to-ps5-in-2027/",
+      "https://blog.playstation.com/2026/11/18/grand-theft-auto-vi-launches-tomorrow-november-19/",
       "https://blog.playstation.com/2026/11/20/official-playstation-podcast-episode-553-peak-gaming/",
       "https://blog.playstation.com/2026/11/20/share-of-the-week-texture/",
       "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/",
