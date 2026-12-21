@@ -2,16 +2,13 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-21T03:52:38.070Z",
+  "checkedAt": "2026-12-21T20:46:19.863Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
-      "https://blog.playstation.com/2025/07/01/players-choice-vote-for-june-2025s-best-new-game/",
-      "https://blog.playstation.com/2025/07/03/playstation-store-june-2025s-top-downloads/",
       "https://blog.playstation.com/2025/07/04/official-playstation-podcast-episode-518-expedition-connection/",
-      "https://blog.playstation.com/2025/07/04/share-of-the-week-death-stranding-2-on-the-beach/",
       "https://blog.playstation.com/2025/07/07/ill-developer-qa-monsters-horror-inspirations-gameplay-mechanics-and-more/",
       "https://blog.playstation.com/2025/07/08/introducing-the-last-of-us-part-ii-remastered-chronological-experience-out-today/",
       "https://blog.playstation.com/2025/07/08/time-flies-lands-on-ps5-on-july-31/",
@@ -807,7 +804,10 @@
       "https://blog.playstation.com/2026/12/18/final-fantasy-x-25th-anniversary-interview/",
       "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
       "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
-      "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/"
+      "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/",
+      "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
+      "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
+      "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/"
     ],
     "removed": []
   }
