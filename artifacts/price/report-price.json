@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:00:24.127Z",
+  "generatedAt": "2026-12-23T22:33:11.230Z",
   "group": "price",
   "summary": [
     {
@@ -21,7 +21,7 @@
       "type": "psa_price_row",
       "changed": false,
       "changedKeys": [],
-      "error": null
+      "error": "TimeoutError: page.waitForSelector: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator('table') to be visible\n"
     }
   ]
 }
