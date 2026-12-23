@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:43:29.778Z",
+  "generatedAt": "2026-12-23T00:08:31.210Z",
   "group": "seo",
   "summary": [
     {
@@ -14,8 +14,11 @@
     {
       "name": "nintendo_us_news_sitemap_diff",
       "type": "sitemap_diff",
-      "changed": false,
-      "changedKeys": [],
+      "changed": true,
+      "changedKeys": [
+        "added",
+        "nowCount"
+      ],
       "error": null
     }
   ]
