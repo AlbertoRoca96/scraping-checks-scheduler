@@ -2,13 +2,12 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-23T22:32:28.722Z",
+  "checkedAt": "2026-12-24T04:48:20.757Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
     "prevCount": 0,
     "added": [
-      "https://blog.playstation.com/2025/07/07/ill-developer-qa-monsters-horror-inspirations-gameplay-mechanics-and-more/",
       "https://blog.playstation.com/2025/07/08/introducing-the-last-of-us-part-ii-remastered-chronological-experience-out-today/",
       "https://blog.playstation.com/2025/07/08/time-flies-lands-on-ps5-on-july-31/",
       "https://blog.playstation.com/2025/07/08/watch-the-ghost-of-yotei-state-of-play-gameplay-deep-dive-on-july-10/",
@@ -756,6 +755,7 @@
       "https://blog.playstation.com/2026/11/18/grand-theft-auto-vi-launches-tomorrow-november-19/",
       "https://blog.playstation.com/2026/11/20/official-playstation-podcast-episode-553-peak-gaming/",
       "https://blog.playstation.com/2026/11/20/share-of-the-week-texture/",
+      "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/",
       "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
       "https://blog.playstation.com/2026/11/26/infinity-nikki-version-3-0-of-yesterday-and-tomorrow-update-live-today-on-ps5/",
       "https://blog.playstation.com/2026/11/27/share-of-the-week-gathered/",
