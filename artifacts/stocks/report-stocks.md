@@ -1,7 +1,7 @@
-# Scrape Report (2026-12-26T23:22:33.270Z)
+# Scrape Report (2026-12-27T01:49:37.519Z)
 
-Group: `stocks`  |  Run: https://github.com/AlbertoRoca96/scraping-checks-scheduler/actions/runs/52024228692
+Group: `stocks`  |  Run: https://github.com/AlbertoRoca96/scraping-checks-scheduler/actions/runs/52040287274
 
 | Check | Changed | Keys | Error |
 |---|:---:|:--|:--|
-| `stock_ntdoy_global_quote` | ✅ | change, changePercent |  |
+| `stock_ntdoy_global_quote` | — |  |  |
