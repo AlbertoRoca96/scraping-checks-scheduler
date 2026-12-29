@@ -2,7 +2,7 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-28T15:30:49.039Z",
+  "checkedAt": "2026-12-29T00:25:21.608Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
@@ -10,7 +10,6 @@
     "added": [
       "https://blog.playstation.com/2025/07/08/introducing-the-last-of-us-part-ii-remastered-chronological-experience-out-today/",
       "https://blog.playstation.com/2025/07/08/time-flies-lands-on-ps5-on-july-31/",
-      "https://blog.playstation.com/2025/07/08/watch-the-ghost-of-yotei-state-of-play-gameplay-deep-dive-on-july-10/",
       "https://blog.playstation.com/2025/07/09/playstation-plus-game-catalog-for-july-cyberpunk-2077-abiotic-factor-banishers-ghosts-of-new-eden-and-more/",
       "https://blog.playstation.com/2025/07/10/first-look-ps5-ghost-of-yotei-limited-edition-console-designs/",
       "https://blog.playstation.com/2025/07/10/helldivers-2-control-group-warbond-launches-july-17/",
@@ -807,7 +806,8 @@
       "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
       "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
       "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
-      "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/"
+      "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
+      "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/"
     ],
     "removed": []
   }
