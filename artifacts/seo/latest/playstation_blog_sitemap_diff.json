@@ -2,7 +2,7 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2026-12-29T23:02:43.817Z",
+  "checkedAt": "2026-12-30T04:51:34.821Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
@@ -10,6 +10,7 @@
     "added": [
       "https://blog.playstation.com/2025/07/08/introducing-the-last-of-us-part-ii-remastered-chronological-experience-out-today/",
       "https://blog.playstation.com/2025/07/08/time-flies-lands-on-ps5-on-july-31/",
+      "https://blog.playstation.com/2025/07/08/watch-the-ghost-of-yotei-state-of-play-gameplay-deep-dive-on-july-10/",
       "https://blog.playstation.com/2025/07/09/playstation-plus-game-catalog-for-july-cyberpunk-2077-abiotic-factor-banishers-ghosts-of-new-eden-and-more/",
       "https://blog.playstation.com/2025/07/10/first-look-ps5-ghost-of-yotei-limited-edition-console-designs/",
       "https://blog.playstation.com/2025/07/10/helldivers-2-control-group-warbond-launches-july-17/",
@@ -758,7 +759,6 @@
       "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
       "https://blog.playstation.com/2026/11/26/infinity-nikki-version-3-0-of-yesterday-and-tomorrow-update-live-today-on-ps5/",
       "https://blog.playstation.com/2026/11/27/share-of-the-week-gathered/",
-      "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/",
       "https://blog.playstation.com/2026/12/01/action-rpg-second-stone-announced-for-ps5/",
       "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/",
       "https://blog.playstation.com/2026/12/01/players-choice-vote-for-novembers-best-new-game-2/",
