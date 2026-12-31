@@ -1,6 +1,6 @@
-# Scrape Report (2026-12-30T20:32:36.779Z)
+# Scrape Report (2026-12-31T02:08:48.193Z)
 
-Group: `compliance`  |  Run: https://github.com/AlbertoRoca96/scraping-checks-scheduler/actions/runs/52834213767
+Group: `compliance`  |  Run: https://github.com/AlbertoRoca96/scraping-checks-scheduler/actions/runs/52883768940
 
 | Check | Changed | Keys | Error |
 |---|:---:|:--|:--|
