@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:47:13.232Z",
+  "generatedAt": "2027-01-02T12:59:25.862Z",
   "group": "compliance",
   "summary": [
     {
@@ -14,7 +14,8 @@
       "type": "content_watch",
       "changed": true,
       "changedKeys": [
-        "hash"
+        "hash",
+        "length"
       ],
       "error": null
     }
