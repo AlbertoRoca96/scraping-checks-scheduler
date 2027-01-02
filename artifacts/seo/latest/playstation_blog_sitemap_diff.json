@@ -2,7 +2,7 @@
   "name": "playstation_blog_sitemap_diff",
   "type": "sitemap_diff",
   "url": "https://blog.playstation.com/sitemap_index.xml",
-  "checkedAt": "2027-01-01T23:14:10.276Z",
+  "checkedAt": "2027-01-02T04:46:17.710Z",
   "data": {
     "source": "https://blog.playstation.com/wp-sitemap.xml",
     "nowCount": 800,
@@ -10,7 +10,6 @@
     "added": [
       "https://blog.playstation.com/2025/07/08/introducing-the-last-of-us-part-ii-remastered-chronological-experience-out-today/",
       "https://blog.playstation.com/2025/07/08/time-flies-lands-on-ps5-on-july-31/",
-      "https://blog.playstation.com/2025/07/08/watch-the-ghost-of-yotei-state-of-play-gameplay-deep-dive-on-july-10/",
       "https://blog.playstation.com/2025/07/09/playstation-plus-game-catalog-for-july-cyberpunk-2077-abiotic-factor-banishers-ghosts-of-new-eden-and-more/",
       "https://blog.playstation.com/2025/07/10/first-look-ps5-ghost-of-yotei-limited-edition-console-designs/",
       "https://blog.playstation.com/2025/07/10/helldivers-2-control-group-warbond-launches-july-17/",
@@ -765,8 +764,9 @@
       "https://blog.playstation.com/2026/12/01/players-choice-vote-for-novembers-best-new-game-2/",
       "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/",
       "https://blog.playstation.com/2026/12/01/runescape-dragonwilds-timeless-treasures-collectors-pack-1-1-update-launch-dec-8/",
-      "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories/",
-      "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced/",
+      "https://blog.playstation.com/2026/12/02/how-one-ghost-sketch-became-waltz-and-jam-coming-to-ps5-on-december-3/",
+      "https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/",
+      "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/",
       "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
       "https://blog.playstation.com/2026/12/04/official-playstation-podcast-episode-554-hard-mode/",
       "https://blog.playstation.com/2026/12/04/saros-how-rahul-kohli-and-housemarque-brought-arjun-devraj-to-life/",
